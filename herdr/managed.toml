@@ -4,6 +4,7 @@
 
 [keys]
 prefix = "ctrl+a"
+last_pane = "prefix+alt+tab"
 
 [[keys.command]]
 key = "prefix+alt+t"
