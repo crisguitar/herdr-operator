@@ -2,6 +2,13 @@
 # Plain keys are set in place; every [[keys.command]] entry is owned by the
 # operator (tagged on the host, replaced wholesale on each apply).
 
+[theme]
+# Follow terminal appearance: Rose Pine at night and Rose Pine Dawn by day.
+name = "rose-pine"
+auto_switch = true
+dark_name = "rose-pine"
+light_name = "rose-pine-dawn"
+
 [keys]
 prefix = "ctrl+a"
 last_pane = "prefix+alt+tab"
